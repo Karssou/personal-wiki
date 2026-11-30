@@ -8,6 +8,12 @@
     "start": "next start",
     "lint": "eslint"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  },
   "dependencies": {
     "@fumadocs/local-md": "^0.5.1",
     "@iconify-json/material-symbols": "^1.2.101",
